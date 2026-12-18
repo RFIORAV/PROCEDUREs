@@ -30,9 +30,10 @@ Parámetros ('[Key=Value[,...]]')
 
 Ejemplos:
  call Report_Reversed_CPA('');
- call Report_Reversed_CPA('Month=2026-04');
- call Report_Reversed_CPA('Month=2026-04,Brand=Betsson,Publisher=10');
- call Report_Reversed_CPA('Month=LM,Filters=Yes');
+ call Report_Reversed_CPA('Month=2026-12');
+ call Report_Reversed_CPA('Month=CM,Brand=Betsson,Publisher=10');
+ call Report_Reversed_CPA('Month=CM,Affiliate=117');
+ call Report_Reversed_CPA('Filters=Yes');
  call Report_Reversed_CPA('Debug=KeyValues');
 
 08.05.2026 v1.0 Primera versión operativa
